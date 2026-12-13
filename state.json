@@ -1,0 +1,519 @@
+{
+ "assets": {
+  "MJSCalc-Setup-arm64.exe": {
+   "count": 1,
+   "id": 811124713,
+   "uploaded": "2026-11-30T04:33:41Z",
+   "version": null
+  },
+  "MJSCalc-Setup-x64.exe": {
+   "count": 1,
+   "id": 811130198,
+   "uploaded": "2026-11-30T04:35:14Z",
+   "version": null
+  },
+  "MJSCalc-linux-aarch64.tar.gz": {
+   "count": 1,
+   "id": 811124327,
+   "uploaded": "2026-11-30T04:34:00Z",
+   "version": null
+  },
+  "MJSCalc-linux-x86_64.tar.gz": {
+   "count": 1,
+   "id": 811129166,
+   "uploaded": "2026-11-30T04:34:56Z",
+   "version": null
+  },
+  "MJSCalc-macOS-arm64.dmg": {
+   "count": 3,
+   "id": 802862725,
+   "uploaded": "2026-11-28T02:14:22Z",
+   "version": null
+  },
+  "MJSCalc-macOS-x86_64.dmg": {
+   "count": 1,
+   "id": 802871416,
+   "uploaded": "2026-11-28T02:17:55Z",
+   "version": null
+  },
+  "MJSCalc-windows-arm64-portable.zip": {
+   "count": 1,
+   "id": 811124711,
+   "uploaded": "2026-11-30T04:33:46Z",
+   "version": null
+  },
+  "MJSCalc-windows-x64-portable.zip": {
+   "count": 1,
+   "id": 811130197,
+   "uploaded": "2026-11-30T04:35:15Z",
+   "version": null
+  },
+  "OmniCalc-Setup-arm64.exe": {
+   "count": 1,
+   "id": 790237048,
+   "uploaded": "2026-11-25T05:42:50Z",
+   "version": "3.18.5"
+  },
+  "OmniCalc-Setup-x64.exe": {
+   "count": 1,
+   "id": 790200215,
+   "uploaded": "2026-11-25T05:28:40Z",
+   "version": "3.18.5"
+  },
+  "OmniCalc-linux-aarch64.tar.gz": {
+   "count": 1,
+   "id": 790172244,
+   "uploaded": "2026-11-25T05:17:09Z",
+   "version": "3.18.5"
+  },
+  "OmniCalc-linux-x86_64.tar.gz": {
+   "count": 1,
+   "id": 790164298,
+   "uploaded": "2026-11-25T05:14:28Z",
+   "version": "3.18.5"
+  },
+  "OmniCalc-macOS-arm64.dmg": {
+   "count": 1,
+   "id": 790136217,
+   "uploaded": "2026-11-25T05:04:02Z",
+   "version": "3.18.5"
+  },
+  "OmniCalc-macOS-x86_64.dmg": {
+   "count": 1,
+   "id": 790149712,
+   "uploaded": "2026-11-25T05:08:57Z",
+   "version": "3.18.5"
+  },
+  "OmniCalc-windows-arm64-portable.zip": {
+   "count": 1,
+   "id": 790237045,
+   "uploaded": "2026-11-25T05:42:52Z",
+   "version": "3.18.5"
+  },
+  "OmniCalc-windows-x64-portable.zip": {
+   "count": 1,
+   "id": 790200221,
+   "uploaded": "2026-11-25T05:28:39Z",
+   "version": "3.18.5"
+  },
+  "mjscalc.el10.aarch64.rpm": {
+   "count": 1,
+   "id": 811124326,
+   "uploaded": "2026-11-30T04:33:58Z",
+   "version": null
+  },
+  "mjscalc.el10.x86_64.rpm": {
+   "count": 1,
+   "id": 811129169,
+   "uploaded": "2026-11-30T04:34:54Z",
+   "version": null
+  },
+  "mjscalc.ubuntu.amd64.deb": {
+   "count": 1,
+   "id": 811126398,
+   "uploaded": "2026-11-30T04:33:53Z",
+   "version": null
+  },
+  "mjscalc.ubuntu.arm64.deb": {
+   "count": 1,
+   "id": 811122624,
+   "uploaded": "2026-11-30T04:32:48Z",
+   "version": null
+  },
+  "omnicalc.el10.aarch64.rpm": {
+   "count": 1,
+   "id": 790172247,
+   "uploaded": "2026-11-25T05:17:06Z",
+   "version": "3.18.5"
+  },
+  "omnicalc.el10.x86_64.rpm": {
+   "count": 1,
+   "id": 790164299,
+   "uploaded": "2026-11-25T05:14:27Z",
+   "version": "3.18.5"
+  },
+  "omnicalc.ubuntu.amd64.deb": {
+   "count": 1,
+   "id": 790156210,
+   "uploaded": "2026-11-25T05:11:12Z",
+   "version": "3.18.5"
+  },
+  "omnicalc.ubuntu.arm64.deb": {
+   "count": 1,
+   "id": 790165499,
+   "uploaded": "2026-11-25T05:14:51Z",
+   "version": "3.18.5"
+  },
+  "update-linux-aarch64-deb.json": {
+   "count": 2,
+   "id": 811123877,
+   "uploaded": "2026-11-30T04:32:56Z",
+   "version": null
+  },
+  "update-linux-aarch64.json": {
+   "count": 2,
+   "id": 811127114,
+   "uploaded": "2026-11-30T04:34:02Z",
+   "version": null
+  },
+  "update-linux-x86_64-deb.json": {
+   "count": 2,
+   "id": 811126763,
+   "uploaded": "2026-11-30T04:33:56Z",
+   "version": null
+  },
+  "update-linux-x86_64.json": {
+   "count": 2,
+   "id": 811129713,
+   "uploaded": "2026-11-30T04:34:59Z",
+   "version": null
+  },
+  "update-macos-arm64.json": {
+   "count": 5,
+   "id": 802862943,
+   "uploaded": "2026-11-28T02:14:24Z",
+   "version": "3.19.3"
+  },
+  "update-macos-x86_64.json": {
+   "count": 3,
+   "id": 802871689,
+   "uploaded": "2026-11-28T02:17:58Z",
+   "version": "3.19.3"
+  },
+  "update-windows-arm64.json": {
+   "count": 2,
+   "id": 811126343,
+   "uploaded": "2026-11-30T04:33:49Z",
+   "version": null
+  },
+  "update-windows-x64.json": {
+   "count": 2,
+   "id": 811130774,
+   "uploaded": "2026-11-30T04:35:18Z",
+   "version": null
+  }
+ },
+ "excluded": {
+  "OmniCalc-Setup-arm64.exe": {
+   "3.18.4": 1
+  },
+  "OmniCalc-Setup-x64.exe": {
+   "3.18.4": 1
+  },
+  "OmniCalc-linux-aarch64.tar.gz": {
+   "3.18.4": 1
+  },
+  "OmniCalc-linux-x86_64.tar.gz": {
+   "3.18.4": 1
+  },
+  "OmniCalc-macOS-arm64.dmg": {
+   "3.18.4": 2
+  },
+  "OmniCalc-macOS-x86_64.dmg": {
+   "3.18.4": 1
+  },
+  "OmniCalc-windows-arm64-portable.zip": {
+   "3.18.4": 1
+  },
+  "OmniCalc-windows-x64-portable.zip": {
+   "3.18.4": 1
+  },
+  "omnicalc.el10.aarch64.rpm": {
+   "3.18.4": 1
+  },
+  "omnicalc.el10.x86_64.rpm": {
+   "3.18.4": 1
+  },
+  "omnicalc.ubuntu.amd64.deb": {
+   "3.18.4": 1
+  },
+  "omnicalc.ubuntu.arm64.deb": {
+   "3.18.4": 1
+  },
+  "update-linux-aarch64-deb.json": {
+   "3.18.4": 1
+  },
+  "update-linux-aarch64.json": {
+   "3.18.4": 2
+  },
+  "update-linux-x86_64-deb.json": {
+   "3.18.4": 1
+  },
+  "update-linux-x86_64.json": {
+   "3.18.4": 2
+  },
+  "update-macos-arm64.json": {
+   "3.18.4": 3
+  },
+  "update-macos-x86_64.json": {
+   "3.18.4": 2
+  },
+  "update-windows-arm64.json": {
+   "3.18.4": 2
+  },
+  "update-windows-x64.json": {
+   "3.18.4": 2
+  }
+ },
+ "history": [
+  {
+   "date": "2026-11-22",
+   "downloads": 0,
+   "update_checks": 0
+  },
+  {
+   "date": "2026-11-23",
+   "downloads": 1,
+   "update_checks": 0
+  },
+  {
+   "date": "2026-11-24",
+   "downloads": 1,
+   "update_checks": 0
+  },
+  {
+   "date": "2026-11-25",
+   "downloads": 50,
+   "update_checks": 22
+  },
+  {
+   "date": "2026-11-26",
+   "downloads": 90,
+   "update_checks": 30
+  },
+  {
+   "date": "2026-11-27",
+   "downloads": 92,
+   "update_checks": 30
+  },
+  {
+   "date": "2026-11-28",
+   "downloads": 93,
+   "update_checks": 32
+  },
+  {
+   "date": "2026-11-29",
+   "downloads": 93,
+   "update_checks": 32
+  },
+  {
+   "date": "2026-11-30",
+   "downloads": 105,
+   "update_checks": 49
+  },
+  {
+   "date": "2026-12-01",
+   "downloads": 105,
+   "update_checks": 49
+  },
+  {
+   "date": "2026-12-02",
+   "downloads": 105,
+   "update_checks": 49
+  },
+  {
+   "date": "2026-12-03",
+   "downloads": 106,
+   "update_checks": 52
+  },
+  {
+   "date": "2026-12-04",
+   "downloads": 106,
+   "update_checks": 52
+  },
+  {
+   "date": "2026-12-05",
+   "downloads": 106,
+   "update_checks": 52
+  },
+  {
+   "date": "2026-12-06",
+   "downloads": 106,
+   "update_checks": 52
+  },
+  {
+   "date": "2026-12-07",
+   "downloads": 106,
+   "update_checks": 52
+  },
+  {
+   "date": "2026-12-08",
+   "downloads": 106,
+   "update_checks": 52
+  },
+  {
+   "date": "2026-12-09",
+   "downloads": 106,
+   "update_checks": 52
+  },
+  {
+   "date": "2026-12-10",
+   "downloads": 106,
+   "update_checks": 52
+  },
+  {
+   "date": "2026-12-11",
+   "downloads": 106,
+   "update_checks": 52
+  },
+  {
+   "date": "2026-12-12",
+   "downloads": 106,
+   "update_checks": 52
+  },
+  {
+   "date": "2026-12-13",
+   "downloads": 106,
+   "update_checks": 52
+  }
+ ],
+ "retired": {
+  "MJSCalc-Setup-arm64.exe": {
+   "3.19.0": 3,
+   "3.19.1": 1,
+   "3.19.2": 1
+  },
+  "MJSCalc-Setup-x64.exe": {
+   "3.19.0": 3,
+   "3.19.1": 3,
+   "3.19.2": 1
+  },
+  "MJSCalc-linux-aarch64.tar.gz": {
+   "3.19.0": 3,
+   "3.19.1": 3,
+   "3.19.2": 1
+  },
+  "MJSCalc-linux-x86_64.tar.gz": {
+   "3.19.0": 3,
+   "3.19.1": 3,
+   "3.19.2": 1
+  },
+  "MJSCalc-macOS-arm64.dmg": {
+   "3.19.0": 3,
+   "3.19.1": 1,
+   "3.19.2": 1
+  },
+  "MJSCalc-macOS-x86_64.dmg": {
+   "3.19.0": 3,
+   "3.19.2": 1,
+   "unknown": 1
+  },
+  "MJSCalc-windows-arm64-portable.zip": {
+   "3.19.0": 3,
+   "3.19.1": 1,
+   "3.19.2": 2
+  },
+  "MJSCalc-windows-x64-portable.zip": {
+   "3.19.0": 3,
+   "3.19.1": 3,
+   "3.19.2": 2
+  },
+  "OmniCalc-Setup-arm64.exe": {
+   "unknown": 1
+  },
+  "OmniCalc-Setup-x64.exe": {
+   "3.18.4": 2
+  },
+  "OmniCalc-linux-aarch64.tar.gz": {
+   "3.18.4": 1
+  },
+  "OmniCalc-linux-x86_64.tar.gz": {
+   "3.18.4": 1
+  },
+  "OmniCalc-macOS-arm64.dmg": {
+   "3.18.4": 2
+  },
+  "OmniCalc-macOS-x86_64.dmg": {
+   "3.18.4": 1
+  },
+  "OmniCalc-windows-arm64-portable.zip": {
+   "unknown": 1
+  },
+  "OmniCalc-windows-x64-portable.zip": {
+   "3.18.4": 2
+  },
+  "mjscalc.el10.aarch64.rpm": {
+   "3.19.0": 3,
+   "3.19.1": 3,
+   "3.19.2": 1
+  },
+  "mjscalc.el10.x86_64.rpm": {
+   "3.19.0": 3,
+   "3.19.1": 3,
+   "3.19.2": 1
+  },
+  "mjscalc.ubuntu.amd64.deb": {
+   "3.19.0": 3,
+   "3.19.2": 1,
+   "unknown": 3
+  },
+  "mjscalc.ubuntu.arm64.deb": {
+   "3.19.0": 3,
+   "3.19.1": 3,
+   "3.19.2": 1
+  },
+  "omnicalc.el10.aarch64.rpm": {
+   "3.18.4": 1
+  },
+  "omnicalc.el10.x86_64.rpm": {
+   "3.18.4": 1
+  },
+  "omnicalc.ubuntu.amd64.deb": {
+   "3.18.4": 1
+  },
+  "omnicalc.ubuntu.arm64.deb": {
+   "3.18.4": 1
+  },
+  "update-linux-aarch64-deb.json": {
+   "3.18.4": 1,
+   "3.19.0": 2,
+   "3.19.1": 0,
+   "3.19.2": 1
+  },
+  "update-linux-aarch64.json": {
+   "3.18.4": 2,
+   "3.19.0": 2,
+   "3.19.1": 0,
+   "3.19.2": 1
+  },
+  "update-linux-x86_64-deb.json": {
+   "3.18.4": 1,
+   "3.19.0": 2,
+   "3.19.1": 0,
+   "3.19.2": 1
+  },
+  "update-linux-x86_64.json": {
+   "3.18.4": 2,
+   "3.19.0": 3,
+   "3.19.1": 0,
+   "3.19.2": 1
+  },
+  "update-macos-arm64.json": {
+   "3.18.4": 4,
+   "3.19.0": 2,
+   "3.19.1": 0,
+   "3.19.2": 2,
+   "unknown": 2
+  },
+  "update-macos-x86_64.json": {
+   "3.18.4": 2,
+   "3.19.0": 2,
+   "3.19.1": 0,
+   "3.19.2": 2
+  },
+  "update-windows-arm64.json": {
+   "3.18.4": 2,
+   "3.19.0": 2,
+   "3.19.1": 0,
+   "3.19.2": 1
+  },
+  "update-windows-x64.json": {
+   "3.18.4": 3,
+   "3.19.0": 3,
+   "3.19.1": 0,
+   "3.19.2": 1
+  }
+ },
+ "since": "2026-11-22",
+ "updated": "2026-12-13T02:59:47+00:00"
+}
